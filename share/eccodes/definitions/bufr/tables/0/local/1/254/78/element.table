@@ -1,0 +1,16 @@
+#code|abbreviation|type|name|unit|scale|reference|width|crex_unit|crex_scale|crex_width
+001156|balloonFlightNumber|string|BALLOON FLIGHT NUMBER|CCITT IA5|0|0|64
+001157|balloonRegistrationNumber|string|BALLOON REGISTRATION NUMBER|CCITT IA5|0|0|80
+002079|signalType|string|SIGNAL TYPE|CCITT IA5|0|0|24
+008100|radioOccultationVerticalSignificance|table|RADIO OCCULTATION VERTICAL SIGNIFICANCE|Code table|0|0|5
+008101|radioOccultationDiagnosticType|table|RADIO OCCULTATION DIAGNOSTIC TYPE|Code table|0|0|5
+010037|straightLineTangentAltitude|double|STRAIGHT LINE TANGENT ALTITUDE|m|0|-400000|19
+012009|dryTemperature|double|DRY TEMPERATURE|K|1|0|12
+015100|estimatedBendingAngleError|double|ESTIMATED BENDING ANGLE ERROR|rad|8|0|20
+015101|estimatedErrorInAtmosphericRefractivity|double|ESTIMATED ERROR IN ATMOSPHERIC REFRACTIVITY|Numeric|3|0|16
+015102|calibratedPhaseDifference|double|CALIBRATED PHASE DIFFERENCE|m|3|-500|10
+015103|estimatedErrorInCalibratedPhaseDifference|double|ESTIMATED ERROR IN CALIBRATED PHASE DIFFERENCE|m|3|0|7
+025027|processingModeAndDisposition|table|PROCESSING MODE AND DISPOSITION|Code table|0|0|5
+033008|scaledDiagnostic|double|SCALED DIAGNOSTIC|Numeric|0|-131071|18
+033058|meanSignalToNoiseRatio|double|MEAN SIGNAL TO NOISE RATIO|Numeric|1|0|20
+033059|bendingAngleNoise|double|BENDING ANGLE NOISE|rad|8|0|16

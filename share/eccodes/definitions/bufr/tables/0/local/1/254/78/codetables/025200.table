@@ -1,0 +1,6 @@
+0 0 Operational (Near-Real-Time)
+1 1 Operational (Non-Time-Critical)
+2 2 Validation/Commissioning
+3 3 Reprocessing
+4 4 Testing/Development
+31 31 Missing value

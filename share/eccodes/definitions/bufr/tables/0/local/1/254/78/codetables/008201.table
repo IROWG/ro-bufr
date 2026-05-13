@@ -1,0 +1,11 @@
+0 0 Reserved
+1 1 Local spectral width as a fraction of bending angle
+2 2 Rényi entropy
+3 3 Fractional bending angle difference - first asphericity component
+4 4 Fractional bending angle difference - second asphericity component
+5 5 Fractional refractivity difference - first asphericity component
+6 6 Fractional refractivity difference - second asphericity component
+7 7 Estimated systematic error as a fraction of bending angle
+8 8 Estimated systematic error as a fraction of refractivity
+9 9 Observation-to-background weighting ratio in refractivity retrieval
+31 31 Missing value
